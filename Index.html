@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aakriti — UI/UX designer crafting thoughtful digital experiences.">
+  <title>Aakriti — UI/UX Designer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="Style.css">
+  <script src="Script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#home">aakriti<span>.</span></a>
+
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="mailto:hello@example.com">Contact</a>
+    </nav>
+
+    <a class="availability" href="mailto:hello@example.com">
+      <span></span> Available for work
+    </a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-photo photo-placeholder" role="img" aria-label="Portrait placeholder for your photo">
+        <span class="photo-note">
+          Add your photo<br>
+          <small>images/profile.jpg</small>
+        </span>
+        <img
+          src="ID PHOTO-min.png"
+          alt="Portrait of Aakriti"
+          onerror="this.style.display='none'"
+        >
+      </div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">Hello, I’m Aakriti</p>
+        <h1>Designing digital<br><em>things that feel right.</em></h1>
+        <p class="intro">
+          UI/UX designer turning thoughtful ideas into clear, useful, and delightful experiences.
+        </p>
+        <a class="button" href="#work">
+          Explore my work <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <div class="hero-sticker" aria-hidden="true">✳</div>
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A few recent favorites</p>
+          <h2>Selected <em>work</em></h2>
+        </div>
+
+        <div class="carousel-controls" aria-label="Project gallery controls">
+          <button class="arrow" id="previous" aria-label="Scroll projects left">←</button>
+          <button class="arrow" id="next" aria-label="Scroll projects right">→</button>
+        </div>
+      </div>
+
+      <div class="project-track" id="projectTrack" tabindex="0" aria-label="Scrollable project gallery">
+        <article class="project-card">
+          <div class="project-art art-lilac">
+            <span class="art-tag">MOBILE APP</span>
+            <div class="phone">
+              <span class="phone-dot"></span>
+              <b>Good<br>food,<br><i>good mood.</i></b>
+              <span class="phone-line"></span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Daily Dish</h3>
+              <p>Food ordering · Product design</p>
+            </div>
+            <span class="project-link">↗</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art art-yellow">
+            <span class="art-tag">BRAND + DIGITAL</span>
+            <div class="poster">
+              <span>made for<br><strong>slow<br>mornings</strong></span>
+              <i>☼</i>
+            </div>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Sunday Studio</h3>
+              <p>Brand identity · E-commerce</p>
+            </div>
+            <span class="project-link">↗</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art art-pink">
+            <span class="art-tag">WEB DESIGN</span>
+            <div class="web-window">
+              <small>kindred / community</small>
+              <b>A little<br>closer,<br><i>every day.</i></b>
+              <span>Find your people →</span>
+            </div>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Kindred</h3>
+              <p>Community platform · UX/UI</p>
+            </div>
+            <span class="project-link">↗</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art art-blue">
+            <span class="art-tag">DESIGN SYSTEM</span>
+            <div class="orbit">✦<span>ease</span>✦</div>
+            <div class="swatches"><i></i><i></i><i></i></div>
+          </div>
+          <div class="project-info">
+            <div>
+              <h3>Ease Finance</h3>
+              <p>Fintech · Product design</p>
+            </div>
+            <span class="project-link">↗</span>
+          </div>
+        </article>
+      </div>
+
+      <p class="scroll-hint">Scroll to explore <span>→</span></p>
+    </section>
+
+    <section class="about" id="about">
+      <span class="about-mark">✳</span>
+      <div>
+        <p class="eyebrow">A little about me</p>
+        <h2>Curious by nature.<br><em>Designer by choice.</em></h2>
+      </div>
+      <p class="about-text">
+        I partner with people to make digital experiences feel simple, human, and memorable.
+        From first sketch to final detail, I care about how it works and how it feels.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="wordmark" href="#home">aakriti<span>.</span></a>
+    <p>Made with care · <span id="year"></span></p>
+    <a href="mailto:hello@example.com">Say hello ↗</a>
+  </footer>
+</body>
+</html>
